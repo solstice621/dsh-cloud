@@ -1,6 +1,7 @@
 {
   "name": "dsh-cloud-plugin",
   "version": "0.1.2",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Persistent remote DSH tasks across devices and self-hosted runners",
   "type": "module",
   "main": "host.js",
@@ -17,7 +18,8 @@
   "files": [
     "host.js",
     "client.js",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {

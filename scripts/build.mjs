@@ -42,6 +42,6 @@ if (existsSync("packages/dsh-cloud-plugin/client.tsx")) {
     external: ["@deepseek-ai/*", "zod"],
     target: "node24",
   });
-  for (const file of ["package.json", "cordis.patch.yml"])
+  for (const file of ["package.json", "cordis.patch.yml", "LICENSE"])
     await copyFile(`packages/dsh-cloud-plugin/${file}`, `dist/plugin/${file}`);
 }

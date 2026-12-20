@@ -156,3 +156,7 @@ docker buildx build --platform linux/arm64 -t dsh-cloud-runtime:0.1.1-arm64 --lo
 ## 本机桌面演示记录
 
 此次已将 0.1.1 插件装入本机 DSH `0.2.1-rc.5` 的 desktop profile；原模型配置保持一致。当前本地服务连接固定模型 fixture，只用于界面和执行协议演示。桌面侧栏中的「桌面端云任务验收」保留了问答、停止、恢复和读文件记录。当前演示服务退出后，可运行交付目录旁的 `启动桌面云端演示.command` 继续同一测试数据；该脚本适用于本机交付目录，不属于远程部署步骤。服务未安装为登录自启项。
+
+## 许可
+
+本仓库原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)；依赖项仍适用各自许可。

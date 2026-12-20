@@ -1,6 +1,7 @@
 {
   "name": "dsh-cloud",
   "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "description": "Persistent DSH tasks across devices and self-hosted runners",
